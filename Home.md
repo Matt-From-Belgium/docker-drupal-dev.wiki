@@ -8,6 +8,9 @@ This is a template for creating Drupalprojects with composer and using docker to
   a PhpMyAdmin container based on the official container image
 
 # How to use this image
+## Prerequisites
+You need to have Docker Engine and Docker-compose installed.
+
 ## new projects
 You can create a new repository by using this repo as a template
 After cloning your new repository you can use docker-compose up to start the containers
