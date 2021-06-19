@@ -22,6 +22,6 @@ You can add the contents of the docker folder and docker-compose.yaml to your pr
 Don't use the composer.json included in this project or you will be reset to basic dependencies for a new drupal site and that might break things.
 
 ## Where is everything?
-- the drupalsite is on http://localhost:80
+- the drupalsite is on http://localhost:80. You can login with user admin and password admin
 - phpmyadmin can be used on http://localhost:5000
 - the MySQL server is on localhost port 3306
