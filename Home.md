@@ -21,6 +21,8 @@ After cloning your new repository you can use docker-compose up to start the con
 You can add the contents of the docker folder and docker-compose.yaml to your project to use this project. 
 Don't use the composer.json included in this project or you will be reset to basic dependencies for a new drupal site and that might break things.
 
+The installer will import your existing configuration in /config while installing drupal.
+
 ## Where is everything?
 - the drupalsite is on http://localhost:80. You can login with user admin and password admin
 - phpmyadmin can be used on http://localhost:5000
